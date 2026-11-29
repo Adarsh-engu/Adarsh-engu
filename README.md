@@ -1,96 +1,54 @@
 <div align="center">
-
-<!-- Animated typing header -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Adarsh+%F0%9F%91%8B;B.Tech+Student+%7C+Aspiring+Developer;DSA+%2B+Python+Enthusiast;Learning+Full-Stack+Web+Dev" alt="Typing SVG" />
-
-<!-- Optional wave banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:58A6FF,100:1e2327&height=180&section=header&text=Adarsh%20Engu&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38" />
-
-</div>
-
-### 🎯 About Me
-
-- 🎓 B.Tech Student | Aspiring Developer
-- 💡 Strong interest in **Data Structures, Algorithms, and Python**
-- 🌱 Currently learning: **Full-Stack Web Development, C, Java, Python**
-- 🚀 Built a live recruitment portal for my college's ACM Student Chapter
-- 📍 Based in Hyderabad, India
-- ⚡ Fun fact: I like turning "it doesn't work" into "it works" one bug at a time
-
-<br>
-
-### 🚀 Featured Projects
-
-<div align="center">
-
-<a href="https://github.com/Adarsh-engu/acm-recruitements">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Adarsh-engu&repo=acm-recruitements&theme=tokyonight&hide_border=true" />
-</a>
-<a href="https://github.com/Adarsh-engu/Student-Expense-Tracker">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Adarsh-engu&repo=Student-Expense-Tracker&theme=tokyonight&hide_border=true" />
-</a>
-
-</div>
-
-- **[ACM GRIET Recruitments Portal](https://github.com/Adarsh-engu/acm-recruitements)** — Official recruitment platform for the ACM GRIET Student Chapter, built with Next.js + TypeScript, live at [acm-recruitement.vercel.app](https://acm-recruitement.vercel.app)
-- **[Student Expense Tracker](https://github.com/Adarsh-engu/Student-Expense-Tracker)** — Full-stack expense tracking app with a separate frontend and backend
-
-<br>
-
-### 🛠️ Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,ts,nextjs,nodejs,react,html,css,git,github,vscode,mysql" />
-
+  <img src="./terminal.svg" alt="adarsh@github: ~/profile" width="840"/>
 </div>
 
 <br>
 
-### 📊 GitHub Stats
+CS undergrad at GRIET, Hyderabad (class of 2028). I build backend systems and ML pipelines, and I spend more time on LeetCode than I'd like to admit.
+
+## Projects
+
+**CaseBridge** · Cross-bureau complaint intelligence (Smart India Hackathon 2026, team of 3, I did the implementation)
+A dashboard for AICTE bureaus to track complaint cases and flag overlaps across bureaus. FastAPI + React/TypeScript + PostgreSQL on Supabase. The overlap engine uses TF-IDF matching (F1 0.822 on a 482-pair held-out set, evaluated on 555 synthetic cases across 25 institutions). 145 backend tests.
+[Live app](https://case-bridge-xczj.vercel.app/login) · [Repo](https://github.com/Sohana-018/CaseBridge)
+
+**VeriTrust** · RAG that checks its own answers
+Retrieval-grounded answers get passed through claim checking and an LLM judge; the pipeline corrects itself or abstains instead of hallucinating. ChromaDB for vector storage. 10/10 on a 10-question retrieval eval.
+[Repo](https://github.com/adarsh-engu/veritrust)
+
+**Tel Setu** · LLM + graph ML matching
+LLMs pull structured information out of reports, then a GraphSAGE-based matcher links related reports and schedules tasks, sending uncertain matches for human review.
+[Repo](https://github.com/Adarsh-engu/SIH)
+
+Also built the live recruitment portal for my college's ACM Student Chapter.
+
+## Numbers
+
+- 9.12 CGPA
+- LeetCode: peak rating 1805, 450+ problems solved ([Adarsh7147](https://leetcode.com/Adarsh7147))
+- NPTEL Data Science for Engineers, 83%
+
+## Stack
 
 <div align="center">
+  <img src="https://skillicons.dev/icons?i=java,cpp,python,ts,js,react,fastapi,postgres,supabase,docker,git&theme=dark" alt="Java, C++, Python, TypeScript, JavaScript, React, FastAPI, PostgreSQL, Supabase, Docker, Git"/>
+</div>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Adarsh-engu&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adarsh-engu&layout=compact&theme=tokyonight&hide_border=true" />
+## GitHub stats
 
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Adarsh-engu&show_icons=true&hide_border=true&bg_color=0d1117&title_color=79c0ff&text_color=c9d1d9&icon_color=7ee787" alt="Adarsh's GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adarsh-engu&layout=compact&hide_border=true&bg_color=0d1117&title_color=79c0ff&text_color=c9d1d9" alt="Top languages"/>
+</div>
+
+## Reach me
+
+<div align="center">
+  <a href="mailto:adarsh7147@gmail.com"><img src="https://img.shields.io/badge/adarsh7147@gmail.com-161b22?style=flat-square&logo=gmail&logoColor=c9d1d9" alt="email"/></a>
+  <a href="https://leetcode.com/Adarsh7147"><img src="https://img.shields.io/badge/Adarsh7147-161b22?style=flat-square&logo=leetcode&logoColor=ffa116" alt="leetcode"/></a>
+  <img src="https://komarev.com/ghpvc/?username=Adarsh-engu&color=79c0ff&style=flat-square&label=profile+views" alt="profile views"/>
 </div>
 
 <div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Adarsh-engu&theme=tokyonight&hide_border=true" />
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Adarsh-engu&theme=tokyo-night&hide_border=true" />
-
-</div>
-
-<br>
-
-### 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Adarsh-engu/Adarsh-engu/output/github-contribution-grid-snake.svg" alt="snake animation" />
-
-</div>
-
-<br>
-
-### 🤝 Connect with Me
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/adarsh-engu-17mar07/"><img src="https://skillicons.dev/icons?i=linkedin" /></a>
-<a href="mailto:adarsh7147@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" /></a>
-
-</div>
-
-<br>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e2327,100:58A6FF&height=100&section=footer" />
-
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:161b22,100:1f6feb&height=110&section=footer" width="100%" alt=""/>
 </div>
