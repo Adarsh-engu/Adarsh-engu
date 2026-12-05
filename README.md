@@ -36,10 +36,8 @@ Also built the live recruitment portal for my college's ACM Student Chapter.
 
 ## GitHub stats
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Adarsh-engu&show_icons=true&hide_border=true&bg_color=0d1117&title_color=79c0ff&text_color=c9d1d9&icon_color=7ee787" alt="Adarsh's GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adarsh-engu&layout=compact&hide_border=true&bg_color=0d1117&title_color=79c0ff&text_color=c9d1d9" alt="Top languages"/>
-</div>
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Adarsh-engu&theme=github_dark" alt="Adarsh's GitHub stats"/>
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Adarsh-engu&theme=github_dark" alt="Top languages"/>
 
 ## Reach me
 
