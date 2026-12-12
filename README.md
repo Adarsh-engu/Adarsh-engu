@@ -1,6 +1,6 @@
 <div align="center">
 
-<p><img src="./assets/header.svg" alt="Adarsh Engu, CS undergrad at GRIET, Hyderabad" width="820" /></p>
+<p><img src="./header.svg" alt="Adarsh Engu, CS undergrad at GRIET, Hyderabad" width="820" /></p>
 
 <p><strong>CS undergrad at GRIET, Hyderabad &middot; backend systems and applied ML &middot; competitive programmer</strong></p>
 
@@ -26,13 +26,13 @@
 
 <div align="center">
 
-<p><img src="./assets/terminal.svg" alt="Terminal window: adarsh@github runs whoami, ls ~/projects, cat stack.txt, leetcode --stats and contact --list" width="637" /></p>
+<p><img src="./terminal.svg" alt="Terminal window: adarsh@github runs whoami, ls ~/projects, cat stack.txt, leetcode --stats and contact --list" width="637" /></p>
 
 </div>
 
 Third-year CS at GRIET, Hyderabad, CGPA 9.12. I build backend systems and ML pipelines, run the technical side of ACM GRIET, and right now I'm on Veritas, system design and GATE CSE 2027.
 
-<img src="./assets/divider.svg" alt="" width="100%" />
+<img src="./divider.svg" alt="" width="100%" />
 
 ### 🧭 About Me
 
@@ -41,7 +41,7 @@ Third-year CS at GRIET, Hyderabad, CGPA 9.12. I build backend systems and ML pip
 - 🎯 **Focus:** backend systems and applied ML. Retrieval, claim checking and graph matching, with measured results.
 - 📚 **Right now:** GATE CSE 2027 prep, system design (HLD/LLD), and getting Veritas to v1.
 
-<img src="./assets/divider.svg" alt="" width="100%" />
+<img src="./divider.svg" alt="" width="100%" />
 
 ### 🚀 Featured Projects
 
@@ -107,7 +107,7 @@ Third-year CS at GRIET, Hyderabad, CGPA 9.12. I build backend systems and ML pip
   </tr>
 </table>
 
-<img src="./assets/divider.svg" alt="" width="100%" />
+<img src="./divider.svg" alt="" width="100%" />
 
 ### 🛠️ Technical Skills
 
@@ -120,7 +120,7 @@ Third-year CS at GRIET, Hyderabad, CGPA 9.12. I build backend systems and ML pip
 | **Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) |
 | **Core CS** | Data Structures & Algorithms, OOP, DBMS, Operating Systems, Computer Networks |
 
-<img src="./assets/divider.svg" alt="" width="100%" />
+<img src="./divider.svg" alt="" width="100%" />
 
 ### 🏆 Competitive Programming & Achievements
 
@@ -132,7 +132,7 @@ Third-year CS at GRIET, Hyderabad, CGPA 9.12. I build backend systems and ML pip
 | **Certifications** | NPTEL Data Science for Engineers (**83%**) • EduSkills Google AI-ML Virtual Internship (grade O) |
 | **Club** | Technical Domain Lead, **ACM GRIET Student Chapter** (since Aug 2026) |
 
-<img src="./assets/divider.svg" alt="" width="100%" />
+<img src="./divider.svg" alt="" width="100%" />
 
 ### 📬 Reach Me
 
