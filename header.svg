@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="132" viewBox="0 0 820 132" role="img" aria-label="Adarsh Engu, CS undergrad at GRIET, Hyderabad">
+  <title>Adarsh Engu</title>
+  <defs>
+    <linearGradient id="sweep" x1="-1" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#58a6ff"/>
+      <stop offset="0.45" stop-color="#a371f7"/>
+      <stop offset="0.55" stop-color="#3fb950"/>
+      <stop offset="1" stop-color="#58a6ff"/>
+      <animate attributeName="x1" values="-1;1" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0;2" dur="7s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#58a6ff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#a371f7"/>
+      <stop offset="1" stop-color="#3fb950" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="819" height="131" rx="14" fill="#0d1117" stroke="#30363d"/>
+
+  <text x="410" y="62" text-anchor="middle" fill="url(#sweep)"
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+        font-size="46" font-weight="700">Adarsh Engu</text>
+
+  <g class="sub">
+    <text x="410" y="99" text-anchor="middle" fill="#8b949e"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+          font-size="15">CS undergrad at GRIET, Hyderabad · backend systems and applied ML</text>
+  </g>
+
+  <rect x="410" y="113" width="0" height="2" rx="1" fill="url(#line)">
+    <animate attributeName="x" values="410;250;410" dur="6s" repeatCount="indefinite"/>
+    <animate attributeName="width" values="0;320;0" dur="6s" repeatCount="indefinite"/>
+  </rect>
+
+  <style>
+    .sub { opacity: 1; animation: fade 0.9s ease-out 0.35s both; }
+    @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .sub { animation: none; opacity: 1; } }
+  </style>
+</svg>
