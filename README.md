@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>Adarsh Engu</h1>
+<p><img src="./assets/header.svg" alt="Adarsh Engu, CS undergrad at GRIET, Hyderabad" width="820" /></p>
 
 <p><strong>CS undergrad at GRIET, Hyderabad &middot; backend systems and applied ML &middot; competitive programmer</strong></p>
 
@@ -24,55 +24,15 @@
 
 </div>
 
----
+<div align="center">
 
-```text
-╭────────────────────────────────────────────────────────────────╮
-│  adarsh@github  ~                                              │
-╰────────────────────────────────────────────────────────────────╯
+<p><img src="./assets/terminal.svg" alt="Terminal window: adarsh@github runs whoami, ls ~/projects, cat stack.txt, leetcode --stats and contact --list" width="637" /></p>
 
-adarsh@github:~$ whoami
-Adarsh Engu · third-year CS undergrad at GRIET, Hyderabad (2028)
+</div>
 
-adarsh@github:~$ cat ~/.profile
-CGPA 9.12
-Technical Domain Lead, ACM GRIET Student Chapter (since Aug 2026)
-Backend systems, applied ML, competitive programming
+Third-year CS at GRIET, Hyderabad, CGPA 9.12. I build backend systems and ML pipelines, run the technical side of ACM GRIET, and right now I'm on Veritas, system design and GATE CSE 2027.
 
-adarsh@github:~$ ls ~/projects
-CaseBridge/   complaint overlap engine for AICTE bureaus
-VeriTrust/    RAG that checks its own claims, corrects or abstains
-Tel-Setu/     LLM extraction + GraphSAGE matcher on a schedule graph
-Veritas/      earnings calls vs SEC filings (in progress)
-acm-website/  chapter site for ACM GRIET
-
-adarsh@github:~$ cat stack.txt
-languages   C · Java · Python · TypeScript · JavaScript
-backend     FastAPI · REST APIs · PostgreSQL · Supabase
-frontend    React · Next.js
-ml          PyTorch · PyTorch Geometric · LangGraph · ChromaDB
-tools       Git · Docker · VS Code · Vercel
-
-adarsh@github:~$ leetcode --stats
-Adarsh7147 · 465 solved (193 easy, 244 medium, 28 hard)
-contest rating 1812 · top 8% globally · 49 contests
-
-adarsh@github:~$ cat now.txt
-[ ] Veritas v1: claims checked against SEC filings (target Jan 2027)
-[ ] GATE CSE 2027 preparation
-[ ] system design: HLD and LLD
-[ ] Codeforces: 15 contests in, working toward pupil (1200+)
-
-adarsh@github:~$ contact --list
-email       adarsh7147@gmail.com
-linkedin    linkedin.com/in/adarsh-engu-17mar07
-leetcode    leetcode.com/u/Adarsh7147
-codeforces  codeforces.com/profile/Adarsh7147
-
-adarsh@github:~$ _
-```
-
----
+<img src="./assets/divider.svg" alt="" width="100%" />
 
 ### 🧭 About Me
 
@@ -81,7 +41,7 @@ adarsh@github:~$ _
 - 🎯 **Focus:** backend systems and applied ML. Retrieval, claim checking and graph matching, with measured results.
 - 📚 **Right now:** GATE CSE 2027 prep, system design (HLD/LLD), and getting Veritas to v1.
 
----
+<img src="./assets/divider.svg" alt="" width="100%" />
 
 ### 🚀 Featured Projects
 
@@ -147,7 +107,7 @@ adarsh@github:~$ _
   </tr>
 </table>
 
----
+<img src="./assets/divider.svg" alt="" width="100%" />
 
 ### 🛠️ Technical Skills
 
@@ -160,7 +120,7 @@ adarsh@github:~$ _
 | **Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) |
 | **Core CS** | Data Structures & Algorithms, OOP, DBMS, Operating Systems, Computer Networks |
 
----
+<img src="./assets/divider.svg" alt="" width="100%" />
 
 ### 🏆 Competitive Programming & Achievements
 
@@ -172,7 +132,7 @@ adarsh@github:~$ _
 | **Certifications** | NPTEL Data Science for Engineers (**83%**) • EduSkills Google AI-ML Virtual Internship (grade O) |
 | **Club** | Technical Domain Lead, **ACM GRIET Student Chapter** (since Aug 2026) |
 
----
+<img src="./assets/divider.svg" alt="" width="100%" />
 
 ### 📬 Reach Me
 
@@ -199,8 +159,8 @@ adarsh@github:~$ _
 </p>
 
 
-
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Adarsh-engu&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adarsh-engu&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
 </div>
+
